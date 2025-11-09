@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
-import { useAuth } from '../context/AuthContext';
-import { useLanguage } from '../context/LanguageContext';
+import { useAuth } from '../../context/AuthContext';
+import { useLanguage } from '../../context/LanguageContext';
 import { getTranslation } from '../../services/translation';
 import { db, storage } from '../../services/firebase';
 import { collection, addDoc, serverTimestamp } from 'firebase/firestore';
