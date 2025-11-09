@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { useMockData } from '../../context/MockDataContext';
-import { useLanguage } from '../../context/LanguageContext';
+import { useLanguage } from '../context/LanguageContext';
 
 const MockDashboard = () => {
   const { transactions, userProfile, resetData } = useMockData();
